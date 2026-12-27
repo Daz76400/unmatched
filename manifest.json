@@ -1,13 +1,13 @@
 {
- "name": "Match-up Unmatched",
- "short_name": "Match-up",
- "description": "Tirage de match-ups et collection pour Unmatched",
+ "name": "VS",
+ "short_name": "VS",
+ "description": "Tirage de match-ups et collection pour tes jeux d'affrontement",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
  "orientation": "any",
- "background_color": "#1a1216",
- "theme_color": "#17111a",
+ "background_color": "#121214",
+ "theme_color": "#121214",
  "lang": "fr",
  "icons": [
   {
